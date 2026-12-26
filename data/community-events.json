@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T15:37:35.902794+09:00",
+  "generatedAt": "2026-12-26T22:42:22.112718+09:00",
   "events": [
     {
       "id": "community-nogata-kankoh-83a59e38da86",
@@ -20,13 +20,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:13.811519+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.524968+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:54.212593+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964039+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-5e17844edfe9",
@@ -46,13 +46,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:13.864235+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525015+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:54.268366+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964067+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-9241ea7f6797",
@@ -74,15 +74,15 @@
       "tags": [
         "free"
       ],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "money": "無料",
       "moneyVerification": "publisher_label",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:13.931564+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525054+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:54.310442+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964088+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-958b271cc2fd",
@@ -102,13 +102,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:15.075623+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525087+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:54.351442+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964106+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-a4ecf76c3834",
@@ -128,13 +128,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:16.497376+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525120+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:54.417019+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964123+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-1b89026435e0",
@@ -156,41 +156,15 @@
       "tags": [
         "learn"
       ],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [
         "参加費の表記が複数あり、どれを表示すべきか確認が必要です"
       ],
       "contentNotes": [],
       "contentStatus": "needs_review",
-      "contentCheckedAt": "2026-12-26T15:38:16.552682+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525158+09:00"
-    },
-    {
-      "id": "community-aeon-mall-nogata-ddecd0c7c32a",
-      "title": "本日限定 『劇場版 薬屋のひとりごと 亡妃の秘宝』公開記念イベント 猫猫・壬氏 撮影会",
-      "summary": "イオンモール直方が公開しているイベント情報です。",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "when": "12月26日 11:00／13:00／15:00",
-      "location": "イオンモール直方 1F チューリップコート",
-      "organizerName": "",
-      "publisherName": "イオンモール直方",
-      "sourceUrl": "https://nogata.aeonmall.jp/event/606d7816-f177-4d06-adda-622b8e8dd920",
-      "sourceType": "commercial",
-      "sourceLabel": "商業施設",
-      "verificationLevel": "publisher",
-      "status": "scheduled",
-      "statusLabel": "受付終了",
-      "category": "イベント",
-      "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
-      "applicationStatus": "closed",
-      "contentIssues": [],
-      "contentNotes": [],
-      "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:17.171402+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525192+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:54.453178+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964140+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-8347d158e6ab",
@@ -212,15 +186,15 @@
       "tags": [
         "learn"
       ],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "money": "300円",
       "moneyVerification": "publisher_label",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:17.223549+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525228+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:54.492825+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964158+09:00"
     },
     {
       "id": "community-ongagawa-mizubekan-08ce6903efbb",
@@ -245,13 +219,13 @@
         "outdoor"
       ],
       "recurrence": "毎月最後の日曜日",
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:17.961525+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525261+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.080545+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964178+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-52085e7cbd80",
@@ -271,13 +245,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:18.525862+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525293+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.125292+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964194+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-a80f4b5c9758",
@@ -297,13 +271,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:18.542957+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525327+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.163654+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964211+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-6b1435392039",
@@ -323,13 +297,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:18.591558+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525358+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.202356+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964228+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-d52df1485d67",
@@ -349,13 +323,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:18.847970+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525392+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.243924+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964243+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-684ba720e67a",
@@ -375,13 +349,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:18.866747+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525425+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.303308+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964260+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-154b91fa994a",
@@ -401,13 +375,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:19.877135+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525457+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.350032+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964276+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-ed1fbade0d01",
@@ -429,15 +403,15 @@
       "tags": [
         "family"
       ],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "money": "200円",
       "moneyVerification": "publisher_label",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:20.658159+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525489+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.390942+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964295+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-6af0206e8752",
@@ -457,13 +431,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:20.683109+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525519+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.432880+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964312+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-8b58cba308a9",
@@ -483,13 +457,13 @@
       "statusLabel": "受付終了",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "closed",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:20.729586+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525550+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.472636+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964328+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-cf79a5ca4422",
@@ -509,13 +483,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:20.806278+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525580+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.516086+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964344+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-b5296ee9fc36",
@@ -535,13 +509,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:21.799416+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525683+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.577474+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964359+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-9cb944527dba",
@@ -561,13 +535,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:22.313745+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525722+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.615301+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964375+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-0cc845cb5c1b",
@@ -587,13 +561,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:23.343223+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525754+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.655755+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964447+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-a4e569d163c0",
@@ -613,13 +587,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:24.112369+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525786+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.691838+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964469+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-22c1baaa8d55",
@@ -639,13 +613,13 @@
       "statusLabel": "受付終了",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "closed",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:24.751554+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525816+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.739247+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964488+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-500d8a207e6b",
@@ -667,13 +641,13 @@
       "tags": [
         "participation"
       ],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:25.337656+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525850+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.794421+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964508+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-1f238dc7fca7",
@@ -695,13 +669,13 @@
       "tags": [
         "free"
       ],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:25.395556+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525882+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.846786+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964527+09:00"
     },
     {
       "id": "community-aeon-mall-nogata-10a38fdc179c",
@@ -721,13 +695,13 @@
       "statusLabel": "開催予定",
       "category": "イベント",
       "tags": [],
-      "lastCheckedAt": "2026-12-26T15:37:35.902794+09:00",
+      "lastCheckedAt": "2026-12-26T22:42:22.112718+09:00",
       "applicationStatus": "not_required_or_unknown",
       "contentIssues": [],
       "contentNotes": [],
       "contentStatus": "verified",
-      "contentCheckedAt": "2026-12-26T15:38:25.414148+09:00",
-      "stateCheckedAt": "2026-12-26T15:38:25.525941+09:00"
+      "contentCheckedAt": "2026-12-26T22:42:55.890381+09:00",
+      "stateCheckedAt": "2026-12-26T22:42:55.964545+09:00"
     }
   ],
   "sourceHealth": [
@@ -735,7 +709,7 @@
       "id": "nogata-shakyo",
       "name": "直方市社会福祉協議会",
       "status": "ok",
-      "checkedAt": "2026-12-26T15:37:35.902794+09:00",
+      "checkedAt": "2026-12-26T22:42:22.112718+09:00",
       "fetchStatus": "ok",
       "contentStatus": "no_current_events",
       "contentIssueCount": 0,
@@ -746,7 +720,7 @@
       "id": "nogata-kankoh",
       "name": "直方市観光物産振興協会",
       "status": "ok",
-      "checkedAt": "2026-12-26T15:37:35.902794+09:00",
+      "checkedAt": "2026-12-26T22:42:22.112718+09:00",
       "fetchStatus": "ok",
       "contentStatus": "verified",
       "contentIssueCount": 0,
@@ -757,18 +731,18 @@
       "id": "aeon-mall-nogata",
       "name": "イオンモール直方",
       "status": "ok",
-      "checkedAt": "2026-12-26T15:37:35.902794+09:00",
+      "checkedAt": "2026-12-26T22:42:22.112718+09:00",
       "fetchStatus": "ok",
       "contentStatus": "needs_review",
       "contentIssueCount": 1,
-      "contentVerifiedEvents": 24,
-      "contentEventCount": 25
+      "contentVerifiedEvents": 23,
+      "contentEventCount": 24
     },
     {
       "id": "ongagawa-mizubekan",
       "name": "NPO法人直方川づくりの会",
       "status": "ok",
-      "checkedAt": "2026-12-26T15:37:35.902794+09:00",
+      "checkedAt": "2026-12-26T22:42:22.112718+09:00",
       "fetchStatus": "ok",
       "contentStatus": "verified",
       "contentIssueCount": 0,
@@ -776,7 +750,7 @@
       "contentEventCount": 1
     }
   ],
-  "qualityCheckedAt": "2026-12-26T15:38:25.414176+09:00",
+  "qualityCheckedAt": "2026-12-26T22:42:55.890394+09:00",
   "qualityFetchWarnings": [],
-  "stateCheckedAt": "2026-12-26T15:38:25.525961+09:00"
+  "stateCheckedAt": "2026-12-26T22:42:55.964550+09:00"
 }
